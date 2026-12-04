@@ -4,50 +4,60 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Frequently Asked Questions | GovScraper</title>
-<meta name="description" content="Answers to the most common questions about GovScraper — the DLA contract intelligence platform. Plans, data sources, sourcing tools, trials, and more.">
+<meta name="description" content="Answers to the questions people ask before joining GovScraper: what it is, plans and pricing, the 7-day free trial, where the data comes from, finding suppliers, and winning DLA contracts on DIBBS.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://govscraper.com/faq">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GovScraper FAQ: DLA Contract Intelligence, Answered">
+<meta property="og:description" content="What GovScraper is, how much it costs, where the data comes from, and how members source and win DLA contracts. Plans from $49/month, 7-day free trial on PRO and above.">
+<meta property="og:url" content="https://govscraper.com/faq">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Code+Pro:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=DM+Sans:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
     --accent:#2563EB; --accent-soft:#EFF6FF; --accent-border:#BFDBFE;
-    --navy:#1B2A4A; --bg:#F8FAFC; --border:#E2E8F0; --green:#16A34A;
-    --amber:#D97706; --amber-soft:#FFF7ED; --text:#334155; --muted:#64748B;
+    --ink:#1C252E; --panel:#FAFAF7; --border:#E2E8F0; --muted:#637381;
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:'Manrope',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  body{font-family:'Public Sans',-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:#fff;color:var(--ink);line-height:1.65;font-size:16px}
+  h1,h2,summary,.cta,.cta-band a,.planrow .n{font-family:'DM Sans',sans-serif}
   .topbar{background:#fff;border-bottom:1px solid var(--border);padding:14px 32px;display:flex;align-items:center;justify-content:space-between}
   .topbar img{height:34px}
   .topbar .cta{background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:9px 18px;border-radius:8px}
-  .hero{background:var(--navy);color:#fff;text-align:center;padding:56px 24px 48px}
-  .hero h1{font-size:40px;font-weight:800;letter-spacing:-.01em}
-  .hero p{margin-top:10px;color:#C7D2E4;font-size:17px;max-width:560px;margin-left:auto;margin-right:auto}
+  .hero{background:var(--panel);border-bottom:1px solid var(--border);text-align:center;padding:56px 24px 48px}
+  .hero h1{font-size:40px;font-weight:800;letter-spacing:-.01em;color:var(--ink)}
+  .hero p{margin-top:10px;color:var(--muted);font-size:17px;max-width:560px;margin-left:auto;margin-right:auto}
   .wrap{max-width:840px;margin:0 auto;padding:40px 24px 80px}
   .cat{margin-top:36px}
   .cat:first-child{margin-top:0}
   .cat h2{font-size:14px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
   details{background:#fff;border:1px solid var(--border);border-radius:12px;margin-bottom:10px;overflow:hidden}
-  details[open]{border-color:var(--accent-border);box-shadow:0 4px 16px rgba(27,42,74,.06)}
-  summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;font-weight:700;font-size:16.5px;color:var(--navy)}
+  details[open]{border-color:var(--accent-border);box-shadow:0 4px 16px rgba(28,37,46,.06)}
+  summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;font-weight:700;font-size:17px;color:var(--ink)}
   summary::-webkit-details-marker{display:none}
-  summary:after{content:"+";font-size:22px;font-weight:600;color:var(--accent);flex-shrink:0;transition:transform .15s}
-  details[open] summary:after{content:"–"}
+  summary:after{content:"+";font-size:22px;font-weight:500;color:var(--accent);flex-shrink:0}
+  details[open] summary:after{content:"\2013"}
   .a{padding:0 20px 18px;font-size:15.5px}
   .a p{margin-bottom:10px}
   .a p:last-child{margin-bottom:0}
   .a ul{margin:8px 0 10px 20px}
-  .a li{margin-bottom:5px}
-  .a strong{color:var(--navy)}
-  .plans{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 6px}
-  .plan{border:1px solid var(--border);border-radius:10px;padding:12px 10px;text-align:center;background:var(--bg)}
-  .plan .n{font-weight:800;color:var(--navy);font-size:13px;letter-spacing:.06em}
-  .plan .p{font-family:'Source Code Pro',monospace;font-weight:600;color:var(--accent);font-size:18px;margin-top:2px}
-  .plan .per{font-size:11px;color:var(--muted)}
+  .a li{margin-bottom:6px}
+  .a strong{color:var(--ink)}
+  .a a{color:var(--accent)}
+  .planlist{display:flex;flex-direction:column;gap:8px;margin:12px 0 10px}
+  .planrow{display:flex;align-items:flex-start;gap:16px;border:1px solid var(--border);border-radius:10px;padding:14px 16px;background:var(--panel)}
+  .planrow.hot{border-color:var(--accent-border);background:var(--accent-soft)}
+  .planrow .tag{flex:0 0 118px}
+  .planrow .n{font-weight:800;color:var(--ink);font-size:13px;letter-spacing:.06em}
+  .planrow .p{font-weight:800;color:var(--accent);font-size:19px;margin-top:1px;font-family:'DM Sans',sans-serif}
+  .planrow .per{font-size:11px;color:var(--muted)}
+  .planrow .d{font-size:14.5px;line-height:1.55;padding-top:2px}
   .cta-band{background:var(--accent-soft);border:1px solid var(--accent-border);border-radius:14px;padding:28px;text-align:center;margin-top:48px}
-  .cta-band h3{color:var(--navy);font-size:22px;font-weight:800}
+  .cta-band h3{color:var(--ink);font-size:22px;font-weight:800;font-family:'DM Sans',sans-serif}
   .cta-band p{color:var(--muted);margin:6px 0 16px}
   .cta-band a{background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:10px;display:inline-block}
-  @media (max-width:640px){.plans{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:30px}}
+  @media (max-width:640px){.hero h1{font-size:30px}.planrow{flex-direction:column;gap:6px}.planrow .tag{flex:none}}
 </style>
 </head>
 <body>
@@ -70,14 +80,28 @@
     <details open>
       <summary>What is GovScraper?</summary>
       <div class="a">
-        <p>GovScraper is a contract intelligence platform for <strong>DLA (Defense Logistics Agency) solicitations on DIBBS</strong>. Every day it pulls the new RFQs that match the product categories (FSCs) and manufacturers (CAGEs) you care about, organizes them into one working list, and gives you the tools to go from <strong>new opportunity → sourcing → quote → bid → award</strong> without juggling spreadsheets and browser tabs.</p>
+        <p>GovScraper is a contract intelligence platform for <strong>DLA (Defense Logistics Agency) solicitations on DIBBS</strong>. Every day we pull the new RFQs that match the product categories (FSCs) and manufacturers (CAGEs) you care about, <strong>100% accurate on every pull: no AI guessing, every field parsed directly from the source documents</strong>. We organize them into one working list and give you the tools to go from <strong>new opportunity → sourcing → quote → bid → award</strong> without juggling spreadsheets and browser tabs.</p>
+        <p>Behind it, we maintain one of the deepest datasets in the space: <strong>8 million NSNs</strong>, <strong>4.2 million CAGE codes</strong>, and <strong>1.3 million RFQs (and counting)</strong>, with more robust information on every part and company than other platforms, including NSN-Now, the most commonly used lookup site.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>What makes GovScraper different from other DIBBS tools?</summary>
+      <div class="a">
+        <p>Five things, and they're the reasons members switch to us:</p>
+        <p><strong>1. Accuracy without AI guesswork.</strong> Other platforms are racing to bolt AI readers onto contract data. We went the other way: every field is parsed directly from the source documents, 100% accurate on every pull. When the solicitation says FAT required or MIL-STD-2073 packaging, you're reading the document, not a model's best guess.</p>
+        <p><strong>2. No more downloading a mountain of PDFs.</strong> On DIBBS you download every solicitation just to read it. In GovScraper you open the actual RFQ PDF with one click, right in the platform, no download required. The document is always a click away, and you never have to clear out your downloads folder every week again.</p>
+        <p><strong>3. We don't stop at showing you the RFQ.</strong> Most tools are search engines. GovScraper is built around the part you actually struggle with: sourcing the part and winning it. Find suppliers in the Vendor Pool, email RFQs from your own address, track quotes, build the price sheet, and record the award, all in one place that learns from your history.</p>
+        <p><strong>4. Deeper data.</strong> 8 million NSNs, 4.2 million CAGE codes, and 1.3 million RFQs and counting, with price history and past winners on every part. You bid with the market in view.</p>
+        <p><strong>5. Built by government contractors for government contractors.</strong> Other tools are built by coders who happen to make software, and they miss the most important piece: understanding how you work. We bid on DLA contracts ourselves, so GovScraper follows the exact flow of a working contractor, not an IT department's idea of one.</p>
+        <p>And it starts at $49/month, when comparable platforms start at $199.</p>
       </div>
     </details>
 
     <details>
       <summary>Who is GovScraper for?</summary>
       <div class="a">
-        <p>Small and mid-size businesses that sell parts to the government — distributors, resellers, and manufacturers bidding on DLA contracts. Some of our members are brand new to government contracting; others have been doing this for decades and use GovScraper to stop drowning in manual DIBBS searches.</p>
+        <p>Small and mid-size businesses that sell parts to the government: distributors, resellers, and manufacturers bidding on DLA contracts. Some of our members are brand new to government contracting; others have been doing this for decades and use us to stop drowning in manual DIBBS searches.</p>
       </div>
     </details>
 
@@ -89,6 +113,7 @@
           <li>Training videos that walk through the whole bid process</li>
           <li>A members-only <strong>community forum</strong> with working templates (vendor quote requests, award-day checklists, and more)</li>
           <li><strong>Live Q&amp;A calls twice a month</strong> where you can bring any question</li>
+          <li><strong>Direct access to the GovScraper team at MeND Sourcing</strong>: email, call, or text us. Our job is to keep you a member, and the way we do that is by having your back.</li>
         </ul>
       </div>
     </details>
@@ -96,27 +121,33 @@
     <details>
       <summary>How much does it cost?</summary>
       <div class="a">
-        <div class="plans">
-          <div class="plan"><div class="n">LITE</div><div class="p">$49</div><div class="per">/month</div></div>
-          <div class="plan"><div class="n">PRO</div><div class="p">$100</div><div class="per">/month</div></div>
-          <div class="plan"><div class="n">GOLD</div><div class="p">$149</div><div class="per">/month</div></div>
-          <div class="plan"><div class="n">MAXX</div><div class="p">$225</div><div class="per">/month</div></div>
+        <div class="planlist">
+          <div class="planrow"><div class="tag"><div class="n">FREE</div><div class="p">$0</div><div class="per">/month</div></div><div class="d">View 10 RFQs a day and look around the platform before you spend a dollar.</div></div>
+          <div class="planrow"><div class="tag"><div class="n">LITE</div><div class="p">$49</div><div class="per">/month</div></div><div class="d">20 RFQs a day, plus the <strong>Vendor Pool</strong> (34,000+ suppliers, filterable by FSC), the <strong>member community</strong>, and the core tools.</div></div>
+          <div class="planrow hot"><div class="tag"><div class="n">PRO</div><div class="p">$100</div><div class="per">/month</div></div><div class="d"><strong>Full access.</strong> Every RFQ that matches your FSCs and CAGEs, the complete sourcing workflow, vendor tracking, price sheets, and everything in LITE.</div></div>
+          <div class="planrow"><div class="tag"><div class="n">GOLD</div><div class="p">$149</div><div class="per">/month</div></div><div class="d">Everything in PRO, plus <strong>instant email alerts</strong> the moment an NSN on your watch list hits a brand-new RFQ. You already know the source, so you can be the first bid in.</div></div>
+          <div class="planrow"><div class="tag"><div class="n">MAXX</div><div class="p">$225</div><div class="per">/month</div></div><div class="d"><strong>The full suite, member and supplier side.</strong> Upload entire CSV files of your inventory to find connections to the newest RFQs and keep track of what you stock. Plus <strong>one-send vendor emails</strong>: send an RFQ to every vendor you pick in one go, and each company receives it as a personal email addressed only to them.</div></div>
         </div>
-        <p>Plans differ in how many FSCs and CAGEs you can track and which tools are included. Every plan gets the daily RFQ feed, the sourcing workflow, and community access. See the <a href="https://govscraper.com/pricing">pricing page</a> for the full comparison.</p>
+        <p>See the <a href="https://govscraper.com/pricing">pricing page</a> for the full comparison.</p>
       </div>
     </details>
 
     <details>
       <summary>Is there a free trial or a demo?</summary>
       <div class="a">
-        <p>Yes — you can book a <strong>live demo walkthrough</strong> with our team and see the platform on a real screen share before you commit. We'd rather show you than tell you.</p>
+        <p>Yes to both.</p>
+        <ul>
+          <li><strong>Free trial:</strong> PRO and above come with a <strong>7-day free trial</strong>, so you can run the full workflow on your own FSCs before you pay a dollar.</li>
+          <li><strong>Free account:</strong> the Free plan (10 RFQs a day) has no time limit and no card required, so you can look around for as long as you like.</li>
+          <li><strong>Live demo:</strong> book a walkthrough and we will show you the platform on a real screen share: <a href="https://www.calendly.com/mendsourcing/govscraper">www.calendly.com/mendsourcing/govscraper</a>. We would rather show you than tell you.</li>
+        </ul>
       </div>
     </details>
 
     <details>
       <summary>Can I cancel anytime?</summary>
       <div class="a">
-        <p>Yes. Subscriptions are month-to-month and you can cancel from your account settings — no phone calls, no hoops. You keep access through the end of your billing period.</p>
+        <p>Yes. Everything is month-to-month on purpose: we have to earn your business every month by keeping GovScraper worth your hard-earned money. Cancel anytime from your account settings, no phone calls, no hoops, and you keep access through the end of your billing period.</p>
       </div>
     </details>
   </div>
@@ -127,28 +158,31 @@
     <details>
       <summary>Where does the data come from?</summary>
       <div class="a">
-        <p>From the government's own sources: <strong>DLA DIBBS solicitations</strong>, official <strong>NSN/FLIS catalog data</strong> (item descriptions, approved sources, packaging requirements, acquisition codes), and <strong>public federal award records</strong>. GovScraper's job is to pull it all together, match it to your FSCs and CAGEs, and keep it current — so you never start your morning on the DIBBS website again.</p>
+        <p>Straight from official U.S. government sources, pulled daily and parsed field by field with no AI guessing. We will not publish the full recipe here (our competitors read this page too), but every data point traces back to a government source document.</p>
+        <p>And here is the part that matters: we are sitting on <strong>over 1.3 million parsed RFQs</strong>, and that number grows every single day. The real value of GovScraper is not the scraping. It is the years of data we have already parsed through and keep parsing through. Every new RFQ lands on top of that history: past awards, past winners, past prices. That depth is what tells you whether a bid is worth your time, and nobody starting today can rebuild it overnight.</p>
       </div>
     </details>
 
     <details>
       <summary>How fresh are the RFQs?</summary>
       <div class="a">
-        <p>Your list syncs <strong>daily</strong> — the dashboard shows the exact last-synced time. New solicitations that match your criteria land in your "New Opportunities" the same day they're issued, with the due date, estimated award value, set-aside, and packaging requirements already parsed out.</p>
+        <p>We sync your list <strong>daily</strong>, and the dashboard shows the exact last-synced time. New solicitations that match your criteria land in New Opportunities the same day they are issued, with the due date, estimated award value, set-aside, and packaging requirements already parsed out. And on GOLD and above, your NSN watch list goes further: the moment a brand-new RFQ hits one of your watched NSNs, you get an instant email alert.</p>
       </div>
     </details>
 
     <details>
       <summary>What's an NSN? What's a CAGE code?</summary>
       <div class="a">
-        <p>An <strong>NSN</strong> (National Stock Number) is the government's 13-digit ID for a specific part. A <strong>CAGE code</strong> is a 5-character ID for a specific company facility. Every DLA solicitation revolves around an NSN and its approved-source CAGEs — GovScraper shows you both, with full history: who's approved to supply the part, who has actually won it, and at what price.</p>
+        <p>An <strong>NSN</strong> (National Stock Number) is the government's 13-digit ID for a specific part. A <strong>CAGE code</strong> is a 5-character ID for a specific company facility. Every DLA solicitation revolves around an NSN and its approved-source CAGEs. We show you both with full history: who is approved to supply the part, who has actually won it, and at what price.</p>
+        <p>Two more codes matter more than most people realize: <strong>AMC</strong> and <strong>AMSC</strong> (the Acquisition Method Code and its suffix). Together they tell you whether a part is open to full competition or effectively locked to specific approved sources. In other words, they tell you who you can source the part from before you spend a minute calling vendors. We decode both in plain English on every RFQ and NSN page, so you know at a glance whether a part is open to you, source-restricted, or somewhere in between.</p>
       </div>
     </details>
 
     <details>
       <summary>Can I see what a part sold for in the past?</summary>
       <div class="a">
-        <p>Yes. Every NSN page includes <strong>procurement history</strong> — past awards with dates, winning companies, quantities, and unit prices — plus the average award price and a 12-month demand quantity. That's the difference between guessing your bid price and knowing the market.</p>
+        <p>Yes. Every NSN page includes <strong>procurement history</strong>: past awards with dates, winning companies, quantities, and unit prices, plus the average award price and a 12-month demand quantity.</p>
+        <p>One piece of advice from contractors who use it every day: <strong>history is context, not a price ceiling.</strong> Quantities change, suppliers change, and the government's needs change, so a part that went cheap two years ago can legitimately be worth far more today. Use the history to understand the story of the part (who has won it, how often it comes up, how prices have moved), not as a reason to walk away from a bid.</p>
       </div>
     </details>
   </div>
@@ -162,8 +196,8 @@
         <p>Three ways:</p>
         <ul>
           <li><strong>Filters that match how buyers think:</strong> set-aside type, award value range, packaging spec, FAT/PLT testing, CMMC level, export control, inspection point, and more.</li>
-          <li><strong>Bid Worthiness score:</strong> every NSN gets a 0–100 score across profit margin, award frequency, set-aside availability, packaging burden, and competition.</li>
-          <li><strong>History on every part:</strong> past winners and prices tell you instantly whether there's room for you.</li>
+          <li><strong>Bid Worthiness score:</strong> every NSN gets a 0&ndash;100 score across profit margin, award frequency, set-aside availability, packaging burden, and competition.</li>
+          <li><strong>History on every part:</strong> past winners and prices give you the story of the part at a glance, so you walk into every bid knowing the market instead of guessing.</li>
         </ul>
       </div>
     </details>
@@ -171,28 +205,29 @@
     <details>
       <summary>Can GovScraper help me find suppliers for a part?</summary>
       <div class="a">
-        <p>Yes — this is where members win. Every RFQ shows its <strong>approved source list</strong>, and the <strong>Vendor Pool</strong> (tens of thousands of companies seen in real solicitations and awards) helps you find who actually supplies the part. Add vendors to <strong>My Vendors</strong>, email them RFQs straight from the platform using your own email address, and track every quote — price, lead time, status — in one table that rolls up into your bid price sheet.</p>
+        <p>Yes, and this is where members win. Start with the <strong>Vendor Pool</strong>: over <strong>34,000 vendors, filterable by FSC</strong>, built from real solicitations and award history, so you can see who actually supplies parts like yours, which companies are approved sources, and how many awards each one has won. That is your source of truth.</p>
+        <p>One click adds a vendor to <strong>My Vendors</strong>, your own private copy. From there you grow it: add your contact person, their email and phone, payment terms, and notes. Email them RFQs straight from the platform using your own email address, and we track the rest automatically: RFQs sent, quotes received, response rate, average lead time, awards won through that vendor, and a parts and pricing history of every price they have ever given you. The next time a similar part shows up, you already know who to call and what they quoted last time.</p>
       </div>
     </details>
 
     <details>
       <summary>Does it handle MIL-SPEC packaging requirements?</summary>
       <div class="a">
-        <p>Every RFQ and NSN shows its packaging requirements up front (MIL-STD-2073 vs ASTM, preservation method, unit container, QUP, and the rest of the codes — decoded into plain English). For quoting the packaging itself, GovScraper connects to <strong>GovPacking</strong>, our sister service for MIL-SPEC packaging.</p>
+        <p>Yes. Every RFQ and NSN shows its packaging requirements up front: MIL-STD-2073 vs ASTM, preservation method, unit container, QUP, and the rest of the codes, decoded into plain English. And when you need the packaging itself quoted, <a href="https://govpacking.com"><strong>GovPacking</strong></a>, our sister service for MIL-SPEC packaging, is one click away.</p>
       </div>
     </details>
 
     <details>
       <summary>Can I track my bids and my win rate?</summary>
       <div class="a">
-        <p>Yes. Each RFQ moves through statuses (New Opportunity → Will Source → Currently Sourcing → Ready to Bid → Bid Complete → Won/Lost), and your dashboard rolls them up: bids submitted, awards won, win rate, and your <strong>bid-to-award ratio vs. the industry average</strong>, so you always know how you're performing.</p>
+        <p>Yes, right on your main dashboard under <strong>Post Bid Statistics</strong>. Each RFQ moves through statuses (New Opportunity → Will Source → Currently Sourcing → Ready to Bid → Bid Complete → Won/Lost), and Post Bid Statistics rolls them up: bids submitted, trace requests, awards won, and your win rate. Use the Filters button to view the current week, previous week, current month, previous month, a custom range, or your lifetime totals. And right below it, your <strong>bid-to-award ratio is benchmarked against the industry average</strong>, so you always know how you are performing.</p>
       </div>
     </details>
 
     <details>
       <summary>Does GovScraper submit the bid for me?</summary>
       <div class="a">
-        <p>No — you always place the final bid on DIBBS yourself, under your own account. GovScraper does everything up to that point: finds the opportunity, gives you the part intelligence, manages your vendor quotes, and builds your price sheet, so the actual submission takes minutes instead of hours.</p>
+        <p>No. You always place the final bid on DIBBS yourself, under your own account. We do everything up to that point: find the opportunity, give you the part intelligence, manage your vendor quotes, and build your price sheet, so the actual submission takes minutes instead of hours.</p>
       </div>
     </details>
   </div>
@@ -210,38 +245,61 @@
     <details>
       <summary>Can my business partner or coworker use my account?</summary>
       <div class="a">
-        <p>Today each subscription is a single login. Multi-user team accounts (extra seats under one company account, with an activity trail) are on the roadmap — if that matters for your team, tell us and we'll keep you posted.</p>
+        <p>Today each subscription is a single login. Multi-user team accounts (extra seats under one company account, with an activity trail) are coming in the <strong>first quarter of 2027</strong>. If that matters for your team, tell us and we will keep you posted.</p>
       </div>
     </details>
 
     <details>
-      <summary>I'm a manufacturer or supplier — is GovScraper for me too?</summary>
+      <summary>I'm a manufacturer or supplier &mdash; is GovScraper for me too?</summary>
       <div class="a">
-        <p>Yes. The <strong>Supplier Portal</strong> lets you claim your company's CAGE page, verify your information, and get a GovScraper Verified badge — so the distributors sourcing parts on GovScraper can find you and send you RFQs. It's free to claim your page.</p>
+        <p>Yes. The <strong>Supplier Portal</strong> lets you claim your company's CAGE page, verify your information, and earn a GovScraper Verified badge, so the distributors sourcing parts on GovScraper can find you and send you RFQs. Claiming your page is free. And on MAXX, suppliers go further: upload your full inventory by CSV and we connect it to the newest RFQs automatically.</p>
+        <p>MAXX also includes <strong>mail-merge RFQ emails</strong>. Mail merge means you write one email, pick every vendor you want to quote, and we send each company its own individual copy, addressed only to them, as if you typed it personally. One send instead of twenty, no group email, and no vendor ever sees who you quoted.</p>
       </div>
     </details>
 
     <details>
       <summary>What support do I get as a member?</summary>
       <div class="a">
-        <p>Email support, the members-only community forum (answered daily), <strong>live Q&amp;A calls on the 2nd and 4th Friday of every month</strong>, and a growing library of how-to videos. You're never bidding alone.</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>What makes GovScraper different from other DIBBS tools?</summary>
-      <div class="a">
-        <p>Most tools stop at showing you solicitations. GovScraper is built around the part you actually struggle with: <strong>sourcing the part and winning it</strong>. The vendor workflow — find suppliers, email RFQs, track quotes, build the price sheet, record the award — lives inside the platform, and it learns from your history. Add the community, the live calls, and pricing that starts at $49/month, and you're getting more of the work done for less.</p>
+        <p>Email, call, or text us directly: you have the GovScraper team at MeND Sourcing, not a ticket queue. Beyond that: the members-only community forum (answered daily), <strong>live Q&amp;A calls on the 2nd and 4th Friday of every month</strong>, and a growing library of how-to videos. You are never bidding alone.</p>
       </div>
     </details>
   </div>
 
   <div class="cta-band">
     <h3>Still have a question?</h3>
-    <p>Ask us directly, or bring it to the next live Q&amp;A — we answer everything.</p>
+    <p>Ask us directly, or bring it to the next live Q&amp;A: we answer everything.</p>
     <a href="https://govscraper.com">Create Your Account</a>
   </div>
 
 </div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"What is GovScraper?","acceptedAnswer":{"@type":"Answer","text":"GovScraper is a contract intelligence platform for DLA (Defense Logistics Agency) solicitations on DIBBS. Every day we pull the new RFQs that match your FSCs and CAGEs, 100% accurate on every pull with no AI guessing, organize them into one working list, and give you the tools to go from new opportunity to sourcing to quote to bid to award. Behind it we maintain 8 million NSNs, 4.2 million CAGE codes, and 1.3 million RFQs and counting."}},
+    {"@type":"Question","name":"What makes GovScraper different from other DIBBS tools?","acceptedAnswer":{"@type":"Answer","text":"Five things: accuracy without AI guesswork (every field parsed directly from source documents), no more downloading PDFs (open the actual RFQ with one click in the platform), a complete sourcing workflow (find suppliers, email RFQs, track quotes, build price sheets, record awards), deeper data (8 million NSNs, 4.2 million CAGEs, 1.3 million RFQs with price history), and it is built by government contractors for government contractors. Pricing starts at $49 per month when comparable platforms start at $199."}},
+    {"@type":"Question","name":"Who is GovScraper for?","acceptedAnswer":{"@type":"Answer","text":"Small and mid-size businesses that sell parts to the government: distributors, resellers, and manufacturers bidding on DLA contracts, from first-time contractors to decades-long veterans."}},
+    {"@type":"Question","name":"Do I need experience with government contracting?","acceptedAnswer":{"@type":"Answer","text":"No. Members get training videos, a members-only community forum with working templates, live Q&A calls twice a month, and direct access to the GovScraper team at MeND Sourcing by email, call, or text."}},
+    {"@type":"Question","name":"How much does GovScraper cost?","acceptedAnswer":{"@type":"Answer","text":"Free: view 10 RFQs a day. LITE $49/month: 20 RFQs a day plus the Vendor Pool and member community. PRO $100/month: full access with the complete sourcing workflow. GOLD $149/month: adds instant email alerts when a watched NSN hits a brand-new RFQ. MAXX $225/month: the full suite including supplier-side CSV inventory uploads and one-send mail-merge vendor emails."}},
+    {"@type":"Question","name":"Is there a free trial or a demo?","acceptedAnswer":{"@type":"Answer","text":"Yes to both. PRO and above come with a 7-day free trial, the Free plan has no time limit and no card required, and you can book a live demo walkthrough at www.calendly.com/mendsourcing/govscraper."}},
+    {"@type":"Question","name":"Can I cancel anytime?","acceptedAnswer":{"@type":"Answer","text":"Yes. Everything is month-to-month on purpose: we have to earn your business every month. Cancel anytime from your account settings and keep access through the end of your billing period."}},
+    {"@type":"Question","name":"Where does the data come from?","acceptedAnswer":{"@type":"Answer","text":"Straight from official U.S. government sources, pulled daily and parsed field by field with no AI guessing. We are sitting on over 1.3 million parsed RFQs and that number grows every day; every new RFQ lands on top of years of history: past awards, past winners, past prices."}},
+    {"@type":"Question","name":"How fresh are the RFQs?","acceptedAnswer":{"@type":"Answer","text":"Lists sync daily and new matching solicitations land the same day they are issued, fully parsed. On GOLD and above, watched NSNs trigger instant email alerts the moment a brand-new RFQ appears."}},
+    {"@type":"Question","name":"What's an NSN? What's a CAGE code?","acceptedAnswer":{"@type":"Answer","text":"An NSN (National Stock Number) is the government's 13-digit ID for a specific part. A CAGE code is a 5-character ID for a company facility. AMC and AMSC codes tell you whether a part is open to competition or locked to approved sources; we decode all of them in plain English on every RFQ and NSN page."}},
+    {"@type":"Question","name":"Can I see what a part sold for in the past?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every NSN page includes procurement history: past awards with dates, winning companies, quantities, and unit prices, plus the average award price and 12-month demand. Use history as context about the part, not as a price ceiling or a reason to walk away from a bid."}},
+    {"@type":"Question","name":"How does GovScraper help me decide what's worth bidding?","acceptedAnswer":{"@type":"Answer","text":"Filters that match how buyers think (set-aside, award value, packaging, FAT/PLT, CMMC, export control), a 0-100 Bid Worthiness score on every NSN, and history on every part so you walk into every bid knowing the market."}},
+    {"@type":"Question","name":"Can GovScraper help me find suppliers for a part?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Vendor Pool has over 34,000 vendors filterable by FSC, built from real solicitations and award history. One click adds a vendor to My Vendors, your private copy, where you add contacts and we automatically track RFQs sent, quotes, response rates, lead times, awards, and pricing history."}},
+    {"@type":"Question","name":"Does it handle MIL-SPEC packaging requirements?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every RFQ and NSN shows packaging requirements decoded into plain English, and GovPacking, our sister service for MIL-SPEC packaging, is one click away for quoting the packaging itself."}},
+    {"@type":"Question","name":"Can I track my bids and my win rate?","acceptedAnswer":{"@type":"Answer","text":"Yes, on your main dashboard under Post Bid Statistics: bids submitted, trace requests, awards won, and win rate, filterable by current week, previous week, current month, previous month, custom range, or lifetime, with your bid-to-award ratio benchmarked against the industry average."}},
+    {"@type":"Question","name":"Does GovScraper submit the bid for me?","acceptedAnswer":{"@type":"Answer","text":"No. You always place the final bid on DIBBS yourself. We do everything up to that point: find the opportunity, give you the part intelligence, manage vendor quotes, and build your price sheet, so submission takes minutes instead of hours."}},
+    {"@type":"Question","name":"Is my data private?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your RFQ list, vendors, quotes, price sheets, and notes are private to your account. Other members never see what you are bidding or what your vendors quoted you."}},
+    {"@type":"Question","name":"Can my business partner or coworker use my account?","acceptedAnswer":{"@type":"Answer","text":"Today each subscription is a single login. Multi-user team accounts with extra seats and an activity trail are coming in the first quarter of 2027."}},
+    {"@type":"Question","name":"I'm a manufacturer or supplier. Is GovScraper for me too?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Supplier Portal lets you claim your company's CAGE page free, verify your information, and earn a GovScraper Verified badge so distributors can find you and send you RFQs. On MAXX, upload your full inventory by CSV and we connect it to the newest RFQs automatically, and use mail-merge RFQ emails: one send, each company receives its own individual copy."}},
+    {"@type":"Question","name":"What support do I get as a member?","acceptedAnswer":{"@type":"Answer","text":"Direct access to the GovScraper team at MeND Sourcing by email, call, or text, plus the members-only community forum answered daily, live Q&A calls on the 2nd and 4th Friday of every month, and a growing library of how-to videos."}}
+  ]
+}
+</script>
 </body>
 </html>
